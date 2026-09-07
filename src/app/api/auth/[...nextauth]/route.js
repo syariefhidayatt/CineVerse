@@ -18,6 +18,7 @@ export const authOptions = {
     GoogleProvider({
       clientId: process.env.GOOGLE_ID,
       clientSecret: process.env.GOOGLE_SECRET,
+      allowDangerousEmailAccountLinking: true,
     })
   ],
   secret: process.env.NEXTAUTH_SECRET,
